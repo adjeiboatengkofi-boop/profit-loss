@@ -1,0 +1,8 @@
+print ("Calculating total profit of the seller")
+actual_price = float(input("Please enter the Actual Cost of the product being sold"))
+selling_price = float(input("please enter the amount at which the product is being sold for"))
+if( selling_price>actual_price):
+     amount=selling_price-actual_price
+     print("Total profit =",amount)
+else:
+     print("No Profit!!!!!!!!")
